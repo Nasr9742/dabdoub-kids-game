@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دبدوب 🧸</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="دبدوب: لعبة أطفال ثلاثية الأبعاد، يجمع الدب اللطيف النجوم ويرقص ويستكشف الحديقة.">
+<meta name="theme-color" content="#ff9a3c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="دبدوب">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="start"><h1>دبدوب 🧸</h1><button id="go">ابدأ اللعب</button></div>
+<div id="hud"><div class="pill" id="score">⭐ ٠ / ٢٠</div><div class="pill" id="mus">🎵</div></div>
+<div id="msg"></div>
+<div id="zone"></div>
+<div id="base"><div id="knob"></div></div>
+<div class="btn" id="dance">رقص<br>💃</div>
+<div class="btn" id="jump">قفز<br>⬆️</div>
+<!-- مكتبة الرسوم ثلاثية الأبعاد: محلية إن وُجدت، وإلا من الإنترنت -->
+<script src="three.min.js"></script>
+<script>if(!window.THREE){document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')}</script>
+<script src="game.js"></script>
+</body>
+</html>
